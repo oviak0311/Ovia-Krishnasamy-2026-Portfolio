@@ -5727,13 +5727,6 @@ input:focus-visible {
 
 
 
-/* About: design philosophy (mirrors .about-card) */
-.philosophy-card { margin-top: 28px; }
-.philosophy-intro { align-self: start; }
-.philosophy-label { margin: 0 0 14px; font-size: 12px; font-weight: 700; letter-spacing: .14em; color: var(--green); }
-.philosophy-card h2.philosophy-label { margin: 0; }
-@media (max-width: 900px) { .philosophy-intro { margin-bottom: -20px; } }
-
 /* Diagram images: show the whole diagram, no cropping */
 .case-study-page .cs-image.cs-mockup.cs-mockup-diagram { aspect-ratio: auto; }
 .case-study-page .cs-mockup-diagram .cs-mockup-screen { flex: none; background: #fff; border-radius: 12px; }
@@ -5779,7 +5772,7 @@ input:focus-visible {
 
 /* ========================================
    ABOUT PAGE LAYOUT
-   Photo column + text column, shared by both cards
+   Photo column + text column
 ======================================== */
 .about-page { --about-photo: clamp(280px, 27vw, 400px); }
 
@@ -5808,66 +5801,35 @@ input:focus-visible {
 .about-page .about-content { max-width: 640px; }
 .about-page .about-role { margin-bottom: 20px; }
 
-/* Philosophy: title in the photo column, text lines up with the bio */
-.about-page .philosophy-card { margin-top: 28px; }
-.about-page .philosophy-intro { position: sticky; top: 24px; }
-.about-page .philosophy-label {
-  margin: 0;
-  font-size: 23px;
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: -0.025em;
-  text-transform: none;
-  color: var(--text);
-}
-
 @media (max-width: 1000px) {
   .about-page .about-card { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .about-page .about-image { max-height: 440px; aspect-ratio: 4 / 5; width: min(100%, 380px); }
-  .about-page .philosophy-intro { position: static; }
 }
 @media (max-width: 700px) {
   .about-page .about-image { width: 100%; max-height: 420px; }
 }
 
-/* Philosophy: title on top, paragraphs in two balanced columns (no empty left column) */
-.about-page .philosophy-card { display: block; }
-.about-page .philosophy-intro { position: static; margin-bottom: 24px; }
-.about-page .philosophy-card .about-content {
-  max-width: none;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: clamp(32px, 4vw, 56px);
-  row-gap: 0;
-}
-.about-page .philosophy-card .about-description { margin: 0 0 20px; }
-@media (max-width: 900px) {
-  .about-page .philosophy-card .about-content { grid-template-columns: minmax(0, 1fr); }
-}
-
 /* About: use the full card width so nothing is left blank on the right */
 .about-page { --about-photo: clamp(300px, 32vw, 480px); }
-.about-page .about-card:not(.philosophy-card) .about-content { max-width: none; }
-.about-page .about-card:not(.philosophy-card) .about-description { font-size: clamp(15px, 1.05vw, 17px); line-height: 1.7; }
-.about-page .about-card:not(.philosophy-card) .about-role { font-size: clamp(21px, 1.7vw, 26px); }
-.about-page .philosophy-card .about-description { font-size: clamp(15px, 1.05vw, 17px); }
+.about-page .about-card .about-content { max-width: none; }
+.about-page .about-card .about-description { font-size: clamp(15px, 1.05vw, 17px); line-height: 1.7; }
+.about-page .about-card .about-role { font-size: clamp(21px, 1.7vw, 26px); }
 .about-page .about-info .info-item p { font-size: clamp(13px, 0.9vw, 15px); }
 .about-page .about-info .info-item span { font-size: clamp(10px, 0.75vw, 12px); }
 
 /* About: photo column slightly narrower, photo fills the card height */
 .about-page { --about-photo: clamp(300px, 25vw, 440px); }
 @media (min-width: 1001px) {
-  .about-page .about-card:not(.philosophy-card) { align-items: stretch; }
-  .about-page .about-card:not(.philosophy-card) .about-image { aspect-ratio: auto; height: auto; min-height: 440px; }
+  .about-page .about-card { align-items: stretch; }
+  .about-page .about-card .about-image { aspect-ratio: auto; height: auto; min-height: 440px; }
 }
 
 /* Narrower desktop windows: stack photo above text so neither column is squeezed */
 @media (max-width: 1320px) {
   .about-page .about-card { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .about-page .about-card:not(.philosophy-card) { align-items: start; }
-  .about-page .about-card:not(.philosophy-card) .about-image { aspect-ratio: 4 / 5; height: auto; min-height: 0; max-height: 440px; width: min(100%, 360px); }
-  .about-page .philosophy-card .about-content { grid-template-columns: minmax(0, 1fr); }
+  .about-page .about-card { align-items: start; }
+  .about-page .about-card .about-image { aspect-ratio: 4 / 5; height: auto; min-height: 0; max-height: 440px; width: min(100%, 360px); }
 }
 @media (max-width: 700px) {
-  .about-page .about-card:not(.philosophy-card) .about-image { width: 100%; }
+  .about-page .about-card .about-image { width: 100%; }
 }
