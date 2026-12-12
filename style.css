@@ -3,23 +3,24 @@
 ======================================== */
 
 :root {
-  --background: #F7F2EA;
-  --surface: #FFFDFC;
+  --background: #F5F2EA;  /* warm ivory: page + navigation */
+  --surface: #E8E5DC;     /* soft stone: cards, secondary surfaces */
 
-  --text: #181818;
-  --gray: #716D68;
+  --text: #252522;        /* charcoal: text, preview frames, footer */
+  --gray: #77756E;        /* warm grey: secondary text */
 
-  --sage: #A9BFA8;
-  --sage-soft: #DDE8DC;
+  --green: #3F5947;       /* forest green: primary accent */
+  --terracotta: #B56B50;  /* hover states only */
 
-  --green: #49624D;
-  --green-dark: #344A38;
+  --border: #DED9CF;      /* dividers + borders */
 
-  --coral: #EF8A70;
-  --peach: #F8DED3;
-  --blue: #AFCBE3;
-
-  --border: #E7DED5;
+  /* older names, kept so existing rules stay in the palette */
+  --sage: var(--border);
+  --sage-soft: var(--surface);
+  --green-dark: var(--green);
+  --coral: var(--terracotta);
+  --peach: var(--surface);
+  --blue: var(--border);
 
   --sidebar-width: 350px;
   --sidebar-left: 20px;
@@ -517,7 +518,7 @@ input:focus-visible {
 
   border-radius: 50%;
 
-  background: var(--surface);
+  background: var(--background);
 
   color: var(--green-dark);
 
@@ -552,9 +553,9 @@ input:focus-visible {
   transform:
     translateY(0);
 
-  background: var(--green);
+  background: var(--terracotta);
 
-  color: #FFFFFF;
+  color: var(--background);
 }
 
 
@@ -694,7 +695,7 @@ input:focus-visible {
     0
     18px;
 
-  color: var(--gray);
+  color: var(--text);
 
   font-size: 15px;
 
@@ -735,7 +736,7 @@ input:focus-visible {
 
   margin-bottom: 7px;
 
-  color: var(--coral);
+  color: var(--gray);
 
   font-size: 9px;
   font-weight: 700;
@@ -4278,7 +4279,7 @@ input:focus-visible {
 .playground-item {
   width: 100%;
   height: 280px;
-  background: #49624D;
+  background: #3F5947;
   border-radius: 18px;
 }
 
@@ -4469,9 +4470,9 @@ input:focus-visible {
 
   /* barely-there tint */
   /* off-white, barely distinguishable from the page */
-  background: #FCFCFB;
+  background: var(--background);
 
-  border: 1px solid rgba(0, 0, 0, 0.045);
+  border: 1px solid var(--border);
 
   border-radius: 20px;
 }
@@ -4921,14 +4922,14 @@ input:focus-visible {
 
 /* intro cards + research insights: barely-there tint */
 .case-study-page .cs-insight {
-  background: rgba(73, 98, 77, 0.035);
+  background: var(--surface);
 
-  border-color: rgba(73, 98, 77, 0.08);
+  border-color: var(--border);
 }
 
 /* image boxes */
 .case-study-page .cs-image {
-  background: rgba(73, 98, 77, 0.05);
+  background: var(--surface);
 }
 
 .case-study-page .cs-placeholder i {
@@ -4938,11 +4939,11 @@ input:focus-visible {
 /* thin divider lines */
 .case-study-page .cs-divider::before,
 .case-study-page .cs-divider::after {
-  background: rgba(73, 98, 77, 0.12);
+  background: var(--border);
 }
 
 .case-study-page .case-snapshot {
-  border-color: rgba(73, 98, 77, 0.12);
+  border-color: var(--border);
 }
 
 /* ==========================================================
@@ -5020,7 +5021,7 @@ input:focus-visible {
 }
 
 .case-snapshot.case-snapshot-two > div + div {
-  border-left: 1px solid rgba(73, 98, 77, 0.12);
+  border-left: 1px solid var(--border);
 }
 
 @media (max-width: 700px) {
@@ -5042,7 +5043,7 @@ input:focus-visible {
 ======================================== */
 
 .cs-body a {
-  color: var(--green, #49624D);
+  color: var(--green, #3F5947);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -5181,8 +5182,8 @@ input:focus-visible {
 
   text-align: center;
 
-  background: rgba(73, 98, 77, 0.05);
-  border: 1px solid rgba(73, 98, 77, 0.1);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 40px;
 }
 
@@ -5207,8 +5208,8 @@ input:focus-visible {
 
   border-radius: 999px;
 
-  background: var(--green, #49624D);
-  color: #fff;
+  background: var(--green, #3F5947);
+  color: var(--background);
 
   font-size: 15px;
   font-weight: 600;
@@ -5310,7 +5311,7 @@ input:focus-visible {
 .case-study-page .cs-feature-text p {
   max-width: 440px;
 
-  color: #55514C;
+  color: var(--text);
 
   font-size: clamp(16px, 1.3vw, 19px);
 
@@ -5319,7 +5320,7 @@ input:focus-visible {
 
 .case-study-page .cs-body,
 .case-study-page .cs-intro-card p.cs-body {
-  color: #55514C;
+  color: var(--text);
 }
 
 .case-study-page .cs-intro-card p {
@@ -5401,7 +5402,7 @@ input:focus-visible {
 
   padding: clamp(20px, 3.4vw, 48px) clamp(24px, 12vw, 170px);
 
-  background: #272727;
+  background: var(--text);
 }
 
 .case-study-page .cs-mockup-window {
@@ -5414,8 +5415,8 @@ input:focus-visible {
 
   border-radius: 20px;
 
-  background: #121212;
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06);
+  background: #161614;
+  box-shadow: 0 0 0 1px rgba(245, 242, 234, 0.06);
 }
 
 .case-study-page .cs-mockup-bar {
@@ -5429,7 +5430,7 @@ input:focus-visible {
   align-items: center;
   gap: 18px;
 
-  color: rgba(255, 255, 255, 0.55);
+  color: rgba(245, 242, 234, 0.55);
 
   font-size: 13px;
 }
@@ -5445,7 +5446,7 @@ input:focus-visible {
 
   border-radius: 50%;
 
-  background: rgba(255, 255, 255, 0.28);
+  background: rgba(245, 242, 234, 0.28);
 }
 
 .case-study-page .cs-mockup-screen {
@@ -5457,7 +5458,7 @@ input:focus-visible {
 
   border-radius: 14px 14px 0 0;
 
-  background: #F7F7F7;
+  background: var(--background);
 }
 
 .case-study-page .cs-mockup-screen img {
@@ -5587,8 +5588,8 @@ input:focus-visible {
 
   text-align: center;
 
-  background: rgba(73, 98, 77, 0.05);
-  border: 1px solid rgba(73, 98, 77, 0.1);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 40px;
 }
 
@@ -5606,7 +5607,7 @@ input:focus-visible {
 .case-study-page .cs-end p {
   margin: 12px 0 0;
 
-  color: #55514C;
+  color: var(--gray);
 
   font-size: clamp(16px, 1.3vw, 19px);
   line-height: 1.7;
@@ -5625,10 +5626,10 @@ input:focus-visible {
 .case-study-page .cs-end-link {
   padding: 12px 24px;
 
-  border: 1px solid rgba(73, 98, 77, 0.3);
+  border: 1px solid var(--green);
   border-radius: 999px;
 
-  color: var(--green, #49624D);
+  color: var(--green, #3F5947);
 
   font-size: 15px;
   font-weight: 600;
@@ -5638,7 +5639,9 @@ input:focus-visible {
 }
 
 .case-study-page .cs-end-link:hover {
-  background: rgba(73, 98, 77, 0.08);
+  background: var(--surface);
+  border-color: var(--terracotta);
+  color: var(--terracotta);
 }
 
 .case-study-page .case-study-content {
@@ -5654,11 +5657,11 @@ input:focus-visible {
 }
 
 /* Home page project card: dark browser mockup */
-.project-image.project-mockup{background:#272727;padding:6.5% 7% 0;display:flex;align-items:flex-end}
-.project-mockup .pm-window{width:100%;height:100%;background:#121212;border-radius:14px 14px 0 0;overflow:hidden;display:flex;flex-direction:column}
+.project-image.project-mockup{background:var(--text);padding:6.5% 7% 0;display:flex;align-items:flex-end}
+.project-mockup .pm-window{width:100%;height:100%;background:#161614;border-radius:14px 14px 0 0;overflow:hidden;display:flex;flex-direction:column}
 .project-mockup .pm-bar{height:26px;flex:none;display:flex;align-items:center;padding:0 12px}
 .project-mockup .pm-dots{display:flex;gap:6px}
-.project-mockup .pm-dots i{width:8px;height:8px;border-radius:50%;background:#4a4a4a}
+.project-mockup .pm-dots i{width:8px;height:8px;border-radius:50%;background:#4A4944}
 .project-mockup .pm-screen{flex:1;min-height:0;overflow:hidden;border-radius:8px 8px 0 0;margin:0 10px}
 .project-mockup .pm-screen img{width:100%;height:100%;object-fit:cover;object-position:top}
 
@@ -5682,8 +5685,6 @@ input:focus-visible {
    Eyebrow labels: 12px / 700 / 0.14em / uppercase
    Home card titles: 23px / 600. Buttons on case studies: 14px / 600.
 ======================================== */
-:root { --gray: #55514C; }
-
 .project-category,
 .case-study-page .case-hero-label,
 .case-study-page .cs-intro-card > span,
@@ -5698,7 +5699,7 @@ input:focus-visible {
   text-transform: uppercase;
 }
 
-.project-category { color: var(--coral); }
+.project-category { color: var(--gray); }
 
 .project-details h2 {
   font-size: 23px;
@@ -5742,7 +5743,7 @@ input:focus-visible {
 
 .home-nav a:hover,
 .home-footer a:hover,
-.home-work-heading a:hover { color: var(--green); }
+.home-work-heading a:hover { color: var(--terracotta); }
 
 .home-page a:focus-visible {
   outline: 2px solid var(--green);
@@ -5772,8 +5773,8 @@ input:focus-visible {
 
 .home-hero h1 span { color: var(--green); }
 
-.home-role { margin: 24px 0 0; font-size: 19px; line-height: 1.5; }
-.home-role strong { display: block; font-weight: 600; }
+.home-role { margin: 24px 0 0; font-size: 19px; line-height: 1.5; color: var(--gray); }
+.home-role strong { display: block; font-weight: 600; color: var(--text); }
 
 .home-work-heading {
   margin-bottom: 28px;
@@ -5806,9 +5807,16 @@ input:focus-visible {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 28px;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid var(--text);
   font-size: 16px;
+  background: var(--text);
+  color: var(--background);
+  /* paints the colour edge to edge without changing the footer's size */
+  box-shadow: 0 0 0 100vmax var(--text);
+  clip-path: inset(-1px -100vmax -100vmax);
 }
+
+.home-page .home-footer a:focus-visible { outline-color: var(--background); }
 
 @media (max-width: 760px) {
   .home-page { padding-top: 0; }
@@ -5898,12 +5906,14 @@ input:focus-visible {
 .case-study-page .cs-image-main { margin-top: 48px; }
 .case-study-page .cs-image { border-radius: 12px; }
 
-/* small labels, same coral as the home page */
+/* small labels, same warm grey as the home page */
 .case-study-page .case-hero-label,
 .case-study-page .cs-intro-card > span,
 .case-study-page .cs-label,
 .case-study-page .case-snapshot span,
-.case-study-page .cs-insight-label { color: var(--coral); }
+.case-study-page .cs-insight-label { color: var(--gray); }
+
+.case-study-page .cs-insight-label { color: var(--green); }
 
 /* live site strip */
 .case-study-page .cs-live-card {
