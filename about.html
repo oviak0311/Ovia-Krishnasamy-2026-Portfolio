@@ -48,210 +48,24 @@
 </head>
 
 
-<body>
+<body class="home-page">
 
 
   <!-- ========================================
-       SIDEBAR
+       HEADER
   ========================================= -->
 
-  <aside
-    class="sidebar"
-    id="sidebar"
-  >
+  <header class="home-header">
 
+    <a href="./index.html" class="home-brand">Ovia Krishnasamy</a>
 
-    <div class="mobile-nav-header">
+    <nav class="home-nav" aria-label="Main navigation">
+      <a href="./about.html" aria-current="page">About</a>
+      <a href="./index.html#work">Work</a>
+      <a href="./Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+    </nav>
 
-      <a
-        href="./index.html"
-        class="mobile-brand"
-      >
-        Ovia Krishnasamy
-      </a>
-
-
-      <button
-        class="menu-toggle"
-        id="menuToggle"
-        type="button"
-        aria-label="Open navigation menu"
-        aria-expanded="false"
-        aria-controls="sidebarMenu"
-      >
-
-        <span></span>
-        <span></span>
-        <span></span>
-
-      </button>
-
-    </div>
-
-
-
-    <div
-      class="sidebar-menu"
-      id="sidebarMenu"
-    >
-
-
-      <div>
-
-
-        <div class="profile">
-
-          <div class="profile-text">
-
-            <p class="profile-blurb">
-
-              <strong>
-                Hey! I’m Ovia.
-              </strong>
-
-              <br>
-
-              I’m an interaction designer who loves turning ideas into thoughtful,
-              useful, and engaging digital experiences.
-
-            </p>
-
-          </div>
-
-        </div>
-
-
-
-        <!-- NAVIGATION -->
-
-        <nav
-          class="main-nav"
-          aria-label="Primary navigation"
-        >
-
-
-          <a
-            href="./index.html"
-            class="nav-link"
-          >
-
-            <span class="icon">
-              <i class="fa-solid fa-house"></i>
-            </span>
-
-            <span>
-              Home
-            </span>
-
-          </a>
-
-
-
-          <a
-            href="./about.html"
-            class="nav-link active"
-            aria-current="page"
-          >
-
-            <span class="icon">
-              <i class="fa-solid fa-user"></i>
-            </span>
-
-            <span>
-              About
-            </span>
-
-            <span class="active-dot">
-              •
-            </span>
-
-          </a>
-
-</nav>
-
-
-      </div>
-
-
-
-      <!-- SOCIAL LINKS -->
-
-      <div class="socials">
-
-
-        <a
-          href="https://www.linkedin.com/in/oviak03"
-          target="_blank"
-          rel="noreferrer"
-        >
-
-          <span class="social-icon">
-            <i class="fa-brands fa-linkedin-in"></i>
-          </span>
-
-          <span>
-            LinkedIn
-          </span>
-
-        </a>
-
-
-
-        <a href="mailto:oviak03@gmail.com">
-
-          <span class="social-icon">
-            <i class="fa-solid fa-envelope"></i>
-          </span>
-
-          <span>
-            Email
-          </span>
-
-        </a>
-
-
-
-        <a
-          href="https://github.com/oviak0311"
-          target="_blank"
-          rel="noreferrer"
-        >
-
-          <span class="social-icon">
-            <i class="fa-brands fa-github"></i>
-          </span>
-
-          <span>
-            GitHub
-          </span>
-
-        </a>
-
-
-
-        <a
-          href="./resume.pdf"
-          target="_blank"
-        >
-
-          <span class="social-icon">
-            <i class="fa-solid fa-file-arrow-down"></i>
-          </span>
-
-          <span>
-            Resume
-          </span>
-
-        </a>
-
-
-      </div>
-
-
-    </div>
-
-
-  </aside>
+  </header>
 
 
 
@@ -259,7 +73,16 @@
        ABOUT
   ========================================= -->
 
-  <main class="content about-page">
+  <main class="home-main about-page">
+
+
+    <section class="home-hero">
+
+      <h1>
+        <span>Interaction Designer</span> &amp; Web Developer
+      </h1>
+
+    </section>
 
 
     <section class="about-card">
@@ -281,13 +104,6 @@
       <!-- CONTENT -->
 
       <div class="about-content">
-
-
-        <p class="about-role">
-          Interaction Designer & Web Developer
-        </p>
-
-
 
         <p class="about-description">
 
@@ -324,8 +140,7 @@
           I’m especially interested in the
 
           <strong>
-            arts, festivals, concerts, and entertainment industry
-          </strong>,
+            arts, festivals, concerts, and entertainment industry</strong>,
 
           and I hope to continue combining my design and technical skills
           with experiences that bring people together.
@@ -402,6 +217,17 @@
 
 
   </main>
+
+
+  <!-- ========================================
+       FOOTER
+  ========================================= -->
+
+  <footer class="home-footer">
+    <a href="mailto:oviak03@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/oviak03" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://github.com/oviak0311" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </footer>
 
 
 
